@@ -1,0 +1,17 @@
+# ---- Datasets (not distributed with this repository) ----
+*.csv
+*.xlsx
+*.xls
+*.xlsm
+
+# ---- Jupyter / Python clutter ----
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# ---- OS / editor files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
